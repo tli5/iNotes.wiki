@@ -8,4 +8,6 @@ It provides some great features that aim to provide the best user experience:
 * To provide the best user experience, all notes are organized using collapsible panels.
 ![inotes_2](http://rpi-roomfinder.appspot.com/images/inotes_2.png)
 
+![inotes_4](http://rpi-roomfinder.appspot.com/images/inotes_4.png)
+
 ![inotes_3](http://rpi-roomfinder.appspot.com/images/inotes_3.png)
