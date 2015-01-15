@@ -5,4 +5,5 @@ It provides some great features that aim to provide the best user experience:
 * Users on the registration page gets immediate feedback for the information they put in. No need to go back and forth to verify your user information!
 ![inotes_1](http://rpi-roomfinder.appspot.com/images/inotes_1.png)
 
+* To provide the best user experience, all notes are organized using collapsible panels.
 ![inotes_2](http://rpi-roomfinder.appspot.com/images/inotes_2.png)
