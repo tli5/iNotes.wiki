@@ -11,4 +11,5 @@ It provides some great features that aim to provide the best user experience:
 * Bored at reading notes from a list? Read or edit notes from Bootstrap Modals!
 ![inotes_4](http://rpi-roomfinder.appspot.com/images/inotes_4.png)
 
+* Swiftness is built at heart of the application. Switching between subjects never ever requires reloading the page, thanks to the Ajax technology. 
 ![inotes_3](http://rpi-roomfinder.appspot.com/images/inotes_3.png)
