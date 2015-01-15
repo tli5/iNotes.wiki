@@ -14,5 +14,8 @@ It provides some great features that aim to provide the best user experience:
 * Swiftness is built at heart of the application. Switching between subjects never ever requires reloading the page, thanks to the Ajax technology. 
 ![inotes_3](http://rpi-roomfinder.appspot.com/images/inotes_3.png)
 
-* Try our search box! It provides immediate search results based on the content typed in the search box (You don't even need to hit a button to display the result).
+* Try our search box! It provides immediate search results based on the search content (thanks to Ajax, again). Each result has collapsible content.
 ![inotes_5](http://rpi-roomfinder.appspot.com/images/inotes_5.png)
+
+* And of cause, you can read or edit search content from our Bootstrap Modals!
+![inotes_6](http://rpi-roomfinder.appspot.com/images/inotes_6.png)
