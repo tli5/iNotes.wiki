@@ -1,4 +1,4 @@
-Welcome to ## iNotes, an application to help users organize and create notes swiftly and conveniently.
+Welcome to iNotes, an application to help users organize and create notes swiftly and conveniently.
 
 It provides some great features that aim to provide the best user experience:
 
